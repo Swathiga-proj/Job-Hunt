@@ -1,0 +1,10 @@
+{
+  "target_roles": ["Python Backend Engineer", "AI Engineer / RAG Engineer","Backend developer","junior backend engineer"],
+  "queries": ["ios developer", "swift developer", "swiftui", "python backend developer", "fastapi", "ai engineer", "rag llm engineer"],
+  "remote_queries": ["ios", "swift", "python backend", "ai engineer"],
+  "locations": ["Remote"],
+  "title_keywords": ["python", "backend", "fastapi", "ai", "llm", "rag", "ml", "machine learning"],
+  "exclude_title_keywords": ["intern", "internship", "director", "vp", "head of", "principal", "staff", "manager", "android", "php", ".net", "unity"],
+  "dealbreakers": "Mandatory relocation outside India, roles requiring 10+ years, unpaid or commission-only roles.",
+  "min_salary_note": ""
+}

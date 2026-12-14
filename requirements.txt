@@ -1,0 +1,26 @@
+# fastapi==0.115.*
+# uvicorn[standard]==0.32.*
+# sqlalchemy==2.0.*
+# psycopg2-binary==2.9.*
+# httpx==0.27.*
+# anthropic>=0.40.0
+# python-multipart==0.0.*
+# openpyxl==3.1.*
+# beautifulsoup4==4.12.*
+# playwright>=1.49,<2
+# feedparser
+# google-generativeai
+
+
+sqlalchemy>=2.0,<2.1
+httpx
+beautifulsoup4
+feedparser
+openpyxl
+google-generativeai
+fastapi
+uvicorn
+python-multipart
+playwright
+psycopg2-binary
+python-dotenv
