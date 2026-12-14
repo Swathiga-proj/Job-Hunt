@@ -1,0 +1,41 @@
+cat << 'EOF' > .gitignore
+# Secrets & Database Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# PostgreSQL Dumps & Local Data
+*.sql
+*.dump
+*.backup
+pgdata/
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing, Linting & Type Checking
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs, macOS & IDEs
+*.log
+.DS_Store
+.vscode/
+.idea/
+EOF
